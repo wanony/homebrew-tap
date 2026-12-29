@@ -1,6 +1,6 @@
 cask "bleedbar" do
-  version "0.1.1"
-  sha256 "758d9b78c8f1d2a02638b44a76a318a0e7aee22beeb131e1933564da80879a04"
+  version "0.1.2"
+  sha256 "c3c7b04c146052a895ae1e978b173715790fede48617b721bd1f149376f6689f"
 
   url "https://github.com/wanony/bleedbar/releases/download/v#{version}/BleedBar-v#{version}-macos-arm64.zip"
   name "BleedBar"
