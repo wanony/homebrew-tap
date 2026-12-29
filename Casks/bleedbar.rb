@@ -8,7 +8,7 @@ cask "bleedbar" do
   homepage "https://github.com/wanony/bleedbar"
 
   depends_on arch: :arm64
-  depends_on macos: ">= :sequoia"
+  depends_on macos: :sequoia
 
   app "BleedBar.app"
 
